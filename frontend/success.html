@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Successful</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-body">
+
+<div class="success-card">
+    <div class="success-icon">✅</div>
+
+    <h2>Login Successful</h2>
+    <p>You’re logged in successfully.<br>Proceed to complete your payment.</p>
+
+    <button onclick="goPayment()">Proceed to Payment</button>
+
+    <a href="index.html" class="secondary-link">⬅ Back to Shop</a>
+</div>
+
+<script>
+function goPayment() {
+    window.location.href = "payment.html";
+}
+</script>
+
+</body>
+</html>

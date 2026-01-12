@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>💳 Payment</h1>
+</header>
+
+<div class="payment-container">
+    <h2>Select Payment Method</h2>
+
+    <div class="payment-option" onclick="pay('GPay')">
+        📱 Google Pay
+    </div>
+
+    <div class="payment-option" onclick="pay('Card')">
+        💳 Debit / Credit Card
+    </div>
+
+    <div class="payment-option" onclick="pay('Crypto')">
+        🪙 Crypto (USDT / BTC / ETH)
+    </div>
+</div>
+
+<script src="js/payment.js"></script>
+</body>
+</html>
